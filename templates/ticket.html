@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Tickets pedido #{{ p.folio }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/ticket.css') }}">
+</head>
+<body {% if imprimir %}data-imprimir="1"{% endif %}>
+  <div class="acciones no-imprimir">
+    <button id="btn-imprimir">Imprimir</button>
+    <span>Se imprimen 2 tickets: cliente y cocina.</span>
+  </div>
+
+  <section class="ticket" id="ticket-cliente">
+    <h1>{{ negocio }}</h1>
+    <p class="centro">TICKET DE VENTA</p>
+    <p>Folio: <b>#{{ p.folio }}</b><br>Fecha: {{ p.creado_en }}{% if p.cliente %}<br>Cliente: {{ p.cliente }}{% endif %}</p>
+    <hr>
+    <table>
+      {% for d in p.productos %}
+      <tr><td>{{ d.cantidad }} x {{ d.producto_nombre }}</td><td class="der">{{ pesos(d.subtotal) }}</td></tr>
+      {% for e in d.extras %}<tr class="sub"><td>&nbsp;&nbsp;+ {{ e.nombre }} ({{ pesos(e.precio) }} c/u)</td><td></td></tr>{% endfor %}
+      {% endfor %}
+    </table>
+    <hr>
+    <p class="total">TOTAL: {{ pesos(p.total) }}</p>
+    <p>Forma de pago: {{ p.forma_pago }}{% if p.forma_pago == 'Efectivo' %}<br>Recibido: {{ pesos(p.recibido) }}<br>Cambio: {{ pesos(p.cambio) }}{% endif %}</p>
+    <p class="centro">¡Gracias por su compra!</p>
+  </section>
+
+  <section class="ticket cocina" id="ticket-cocina">
+    <h1>COMANDA COCINA</h1>
+    <p class="folio-grande">#{{ p.folio }}</p>
+    <p>{{ p.creado_en[11:16] }}{% if p.cliente %} · {{ p.cliente }}{% endif %}</p>
+    <hr>
+    {% for d in p.productos %}
+    <div class="item">
+      <b>{{ d.cantidad }} x {{ d.producto_nombre }}</b>
+      {% if d.termino %}<div>» {{ d.termino|upper }}</div>{% endif %}
+      {% for e in d.extras %}<div>+ {{ e.nombre }}</div>{% endfor %}
+      {% for s in d.sin_ingredientes %}<div>SIN {{ s|upper }}</div>{% endfor %}
+      {% if d.notas %}<div>Nota: {{ d.notas }}</div>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  <script src="{{ url_for('static', filename='js/ticket.js') }}"></script>
+</body>
+</html>

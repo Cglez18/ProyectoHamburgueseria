@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="73" time="6.714" timestamp="2026-11-29T16:05:51.945676-06:00" hostname="vm"><testcase classname="tests.test_unidad" name="test_CPU01_subtotal_con_extras" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU02_total_del_pedido" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU03_pedido_vacio_no_es_valido" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU04_cantidad_valida_limites[1-1]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU04_cantidad_valida_limites[50-50]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU04_cantidad_valida_limites[3-3]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU04_cantidad_valida_limites[2.0-2]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU05_cantidad_invalida[0]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU05_cantidad_invalida[51]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU05_cantidad_invalida[-1]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU05_cantidad_invalida[abc]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU05_cantidad_invalida[None]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU05_cantidad_invalida[2.5]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU05_cantidad_invalida[True]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU05_cantidad_invalida[]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU06_conversion_de_precios[85-8500]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU06_conversion_de_precios[85.50-8550]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU06_conversion_de_precios[$1,200-120000]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU06_conversion_de_precios[99.9-9990]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU06_conversion_de_precios[0.01-1]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU07_precio_mal_escrito[]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU07_precio_mal_escrito[   ]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU07_precio_mal_escrito[None]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU07_precio_mal_escrito[abc]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU07_precio_mal_escrito[1.234]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU07_precio_mal_escrito[1.2.3]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU08_validar_precio_limites[0-False]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU08_validar_precio_limites[-100-False]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU08_validar_precio_limites[1-True]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU08_validar_precio_limites[1000000-True]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU08_validar_precio_limites[1000001-False]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU08_validar_precio_limites[10.5-False]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU08_validar_precio_limites[True-False]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU09_formas_de_pago_validas[Efectivo]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU09_formas_de_pago_validas[Tarjeta]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU09_formas_de_pago_validas[Transferencia]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU10_formas_de_pago_invalidas[Bitcoin]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU10_formas_de_pago_invalidas[]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU10_formas_de_pago_invalidas[None]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU10_formas_de_pago_invalidas[efectivo]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU10_formas_de_pago_invalidas[Vales]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU11_calculo_de_cambio" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU12_transiciones_validas" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU13_transiciones_invalidas_todas_las_combinaciones" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU14_transicion_con_rol_incorrecto[Pendiente-En preparaci\xf3n-admin]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU14_transicion_con_rol_incorrecto[En preparaci\xf3n-Listo-admin]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU14_transicion_con_rol_incorrecto[Listo-Entregado-cocinero]" time="0.000" /><testcase classname="tests.test_unidad" name="test_CPU15_formato_de_pesos" time="0.000" /><testcase classname="tests.test_integracion" name="test_CPI01_pedido_llega_a_cocina" time="0.336" /><testcase classname="tests.test_integracion" name="test_CPI02_total_lo_calcula_el_servidor" time="0.224" /><testcase classname="tests.test_integracion" name="test_CPI03_ciclo_completo_de_estados" time="0.328" /><testcase classname="tests.test_integracion" name="test_CPI04_aviso_de_pedido_listo" time="0.327" /><testcase classname="tests.test_integracion" name="test_CPI05_entregado_sale_de_pendientes" time="0.356" /><testcase classname="tests.test_integracion" name="test_CPI06_reportes_de_ventas" time="0.315" /><testcase classname="tests.test_integracion" name="test_CPI07_persistencia_al_reiniciar_servidor" time="0.302" /><testcase classname="tests.test_integracion" name="test_CPI08_persistencia_al_cerrar_sesion" time="0.303" /><testcase classname="tests.test_integracion" name="test_CPI09_administrar_productos" time="0.255" /><testcase classname="tests.test_integracion" name="test_CPI10_validaciones_del_pedido" time="0.308" /><testcase classname="tests.test_integracion" name="test_CPI11_no_se_pueden_saltar_estados" time="0.369" /><testcase classname="tests.test_integracion" name="test_CPI12_personalizacion_y_dos_tickets" time="0.226" /><testcase classname="tests.test_integracion" name="test_CPI13_precio_de_combo" time="0.211" /><testcase classname="tests.test_integracion" name="test_CPI14_reporte_con_fechas_invalidas" time="0.207" /><testcase classname="tests.test_integracion" name="test_CPI15_orden_de_llegada_en_cocina" time="0.317" /><testcase classname="tests.test_seguridad" name="test_CPS01_sin_sesion_no_hay_acceso" time="0.157" /><testcase classname="tests.test_seguridad" name="test_CPS02_cocinero_no_entra_a_funciones_de_admin" time="0.221" /><testcase classname="tests.test_seguridad" name="test_CPS03_cada_rol_solo_hace_sus_cambios" time="0.295" /><testcase classname="tests.test_seguridad" name="test_CPS04_login_incorrecto_e_inyeccion_sql" time="0.225" /><testcase classname="tests.test_seguridad" name="test_CPS05_contrasenas_cifradas" time="0.147" /><testcase classname="tests.test_seguridad" name="test_CPS06_cerrar_sesion" time="0.220" /><testcase classname="tests.test_seguridad" name="test_CPS07_xss_en_nombre_del_cliente" time="0.227" /><testcase classname="tests.test_seguridad" name="test_CPS08_cabeceras_de_seguridad" time="0.234" /><testcase classname="tests.test_seguridad" name="test_CPS09_peticiones_que_no_son_json" time="0.212" /><testcase classname="tests.test_seguridad" name="test_CPS10_datos_manipulados" time="0.217"><failure message="OverflowError: cannot convert float infinity to integer">admin = &lt;FlaskClient &lt;Flask 'app'&gt;&gt;
+
+    def test_CPS10_datos_manipulados(admin):
+        """CP-S10: datos fuera de lo permitido (enviados a mano) se rechazan con 400, nunca con error 500."""
+        refresco = producto_id(admin, "Refresco")
+        pedidos_malos = [
+            {"forma_pago": "Bitcoin", "productos": [{"producto_id": refresco, "cantidad": 1}]},
+            {"forma_pago": "Tarjeta", "productos": [{"producto_id": refresco, "cantidad": 999}]},
+            {"forma_pago": "Tarjeta", "productos": [{"producto_id": 99999, "cantidad": 1}]},
+            {"forma_pago": "Tarjeta", "productos": [{"producto_id": "1; DROP TABLE pedidos", "cantidad": 1}]},
+            {"forma_pago": "Tarjeta", "productos": "no soy lista"},
+            {"forma_pago": "Efectivo", "recibido": "inf", "productos": [{"producto_id": refresco, "cantidad": 1}]},
+            {"forma_pago": "Efectivo", "recibido": "-100", "productos": [{"producto_id": refresco, "cantidad": 1}]},
+        ]
+        for datos in pedidos_malos:
+&gt;           r = admin.post("/api/pedidos", json=datos)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_seguridad.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/testing.py:235: in open
+    response = super().open(
+/usr/local/lib/python3.13/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.py:101: in envoltura
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+app.py:368: in api_pedidos
+    recibido = logic.pesos_a_centavos(data.get("recibido"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+valor = 'inf'
+
+    def pesos_a_centavos(valor):
+        """Convierte un precio capturado (texto o número) a centavos enteros."""
+        if valor is None or (isinstance(valor, str) and valor.strip() == ""):
+            raise ErrorValidacion("El precio es obligatorio.")
+        try:
+            texto = str(valor).strip().replace("$", "").replace(",", "")
+            partes = texto.split(".")
+            if len(partes) &gt; 2 or (len(partes) == 2 and len(partes[1]) &gt; 2):
+                raise ValueError
+&gt;           centavos = round(float(texto) * 100)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+E           OverflowError: cannot convert float infinity to integer
+
+logic.py:40: OverflowError</failure></testcase></testsuite></testsuites>

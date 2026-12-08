@@ -1,0 +1,2 @@
+GET /favicon.ico -> 302 /static/favicon.svg
+GET /static/favicon.svg -> 200 image/svg+xml; charset=utf-8

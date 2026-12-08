@@ -1,0 +1,4 @@
+    centavos = round(float(texto) * 100)
+OverflowError: cannot convert float infinity to integer
+Campo: Precio = inf
+Respuesta: 500 {'error': 'Ocurrió un error en el servidor. Intenta de nuevo.'}

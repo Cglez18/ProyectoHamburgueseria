@@ -1,0 +1,2 @@
+Campo: Paga con = 100.555
+Respuesta: 400 {'error': 'El precio debe ser un número, por ejemplo 85 o 85.50.'}

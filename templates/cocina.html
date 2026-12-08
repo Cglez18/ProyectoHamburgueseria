@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block titulo %}Cocina · {{ negocio }}{% endblock %}
+{% block body_class %}pagina-cocina{% endblock %}
+{% block contenido %}
+<div class="cocina-grid">
+  <section class="columna">
+    <h2>Pendientes <span class="contador" id="n-pendientes">0</span></h2>
+    <p class="nota">Pedidos nuevos. Envíalos a la parrilla para empezar.</p>
+    <div class="tarjetas" id="col-pendientes"></div>
+  </section>
+  <section class="columna parrilla">
+    <h2>🔥 En parrilla <span class="contador" id="n-parrilla">0</span></h2>
+    <p class="nota">Lo que está preparando el parrillero. Márcalo como listo al terminar.</p>
+    <div class="tarjetas" id="col-parrilla"></div>
+  </section>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/comun.js') }}"></script>
+<script src="{{ url_for('static', filename='js/cocina.js') }}"></script>
+{% endblock %}

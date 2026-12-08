@@ -1,0 +1,16 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /home/claude/proyecto/hamburgueseria
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 7 items
+
+tests/test_sistema.py::test_CPSIS01_login_por_rol PASSED                 [ 14%]
+tests/test_sistema.py::test_CPSIS02_login_incorrecto PASSED              [ 28%]
+tests/test_sistema.py::test_CPSIS03_validaciones_en_pantalla PASSED      [ 42%]
+tests/test_sistema.py::test_CPSIS04_ciclo_completo_admin_y_cocina PASSED [ 57%]
+tests/test_sistema.py::test_CPSIS05_productos_desde_pantalla PASSED      [ 71%]
+tests/test_sistema.py::test_CPSIS06_cerrar_sesion_y_regresar PASSED      [ 85%]
+tests/test_sistema.py::test_CPSIS07_cocina_en_celular PASSED             [100%]
+
+- generated xml file: /home/claude/proyecto/hamburgueseria/evidencias/ronda1/resultados_sistema.xml -
+============================== 7 passed in 13.38s ==============================

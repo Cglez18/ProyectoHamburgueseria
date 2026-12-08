@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}{{ negocio }}{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <link rel="icon" href="{{ url_for('static', filename='favicon.svg') }}" type="image/svg+xml">
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  {% if usuario %}
+  <header class="barra">
+    <div class="marca"><span class="logo">🍔</span> {{ negocio }}</div>
+    <div class="sesion">
+      <span class="rol-chip">{{ 'Administrador' if usuario.rol == 'admin' else 'Cocinero' }}</span>
+      <span class="quien">{{ usuario.nombre }}</span>
+      <a class="btn btn-sm btn-claro" href="{{ url_for('logout') }}" id="btn-salir">Cerrar sesión</a>
+    </div>
+  </header>
+  {% endif %}
+  <main>{% block contenido %}{% endblock %}</main>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

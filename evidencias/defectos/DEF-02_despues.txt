@@ -1,0 +1,3 @@
+Zona horaria del servidor (TZ): UTC
+Hora real en Ciudad de México:   2026-11-29 16:08:36
+Hora guardada en el pedido:      2026-11-29 16:08:36

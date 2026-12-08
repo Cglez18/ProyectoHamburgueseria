@@ -1,0 +1,163 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+rootdir: /home/claude/proyecto/hamburgueseria
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collecting ... collected 73 items
+
+tests/test_unidad.py::test_CPU01_subtotal_con_extras PASSED              [  1%]
+tests/test_unidad.py::test_CPU02_total_del_pedido PASSED                 [  2%]
+tests/test_unidad.py::test_CPU03_pedido_vacio_no_es_valido PASSED        [  4%]
+tests/test_unidad.py::test_CPU04_cantidad_valida_limites[1-1] PASSED     [  5%]
+tests/test_unidad.py::test_CPU04_cantidad_valida_limites[50-50] PASSED   [  6%]
+tests/test_unidad.py::test_CPU04_cantidad_valida_limites[3-3] PASSED     [  8%]
+tests/test_unidad.py::test_CPU04_cantidad_valida_limites[2.0-2] PASSED   [  9%]
+tests/test_unidad.py::test_CPU05_cantidad_invalida[0] PASSED             [ 10%]
+tests/test_unidad.py::test_CPU05_cantidad_invalida[51] PASSED            [ 12%]
+tests/test_unidad.py::test_CPU05_cantidad_invalida[-1] PASSED            [ 13%]
+tests/test_unidad.py::test_CPU05_cantidad_invalida[abc] PASSED           [ 15%]
+tests/test_unidad.py::test_CPU05_cantidad_invalida[None] PASSED          [ 16%]
+tests/test_unidad.py::test_CPU05_cantidad_invalida[2.5] PASSED           [ 17%]
+tests/test_unidad.py::test_CPU05_cantidad_invalida[True] PASSED          [ 19%]
+tests/test_unidad.py::test_CPU05_cantidad_invalida[] PASSED              [ 20%]
+tests/test_unidad.py::test_CPU06_conversion_de_precios[85-8500] PASSED   [ 21%]
+tests/test_unidad.py::test_CPU06_conversion_de_precios[85.50-8550] PASSED [ 23%]
+tests/test_unidad.py::test_CPU06_conversion_de_precios[$1,200-120000] PASSED [ 24%]
+tests/test_unidad.py::test_CPU06_conversion_de_precios[99.9-9990] PASSED [ 26%]
+tests/test_unidad.py::test_CPU06_conversion_de_precios[0.01-1] PASSED    [ 27%]
+tests/test_unidad.py::test_CPU07_precio_mal_escrito[] PASSED             [ 28%]
+tests/test_unidad.py::test_CPU07_precio_mal_escrito[   ] PASSED          [ 30%]
+tests/test_unidad.py::test_CPU07_precio_mal_escrito[None] PASSED         [ 31%]
+tests/test_unidad.py::test_CPU07_precio_mal_escrito[abc] PASSED          [ 32%]
+tests/test_unidad.py::test_CPU07_precio_mal_escrito[1.234] PASSED        [ 34%]
+tests/test_unidad.py::test_CPU07_precio_mal_escrito[1.2.3] PASSED        [ 35%]
+tests/test_unidad.py::test_CPU08_validar_precio_limites[0-False] PASSED  [ 36%]
+tests/test_unidad.py::test_CPU08_validar_precio_limites[-100-False] PASSED [ 38%]
+tests/test_unidad.py::test_CPU08_validar_precio_limites[1-True] PASSED   [ 39%]
+tests/test_unidad.py::test_CPU08_validar_precio_limites[1000000-True] PASSED [ 41%]
+tests/test_unidad.py::test_CPU08_validar_precio_limites[1000001-False] PASSED [ 42%]
+tests/test_unidad.py::test_CPU08_validar_precio_limites[10.5-False] PASSED [ 43%]
+tests/test_unidad.py::test_CPU08_validar_precio_limites[True-False] PASSED [ 45%]
+tests/test_unidad.py::test_CPU09_formas_de_pago_validas[Efectivo] PASSED [ 46%]
+tests/test_unidad.py::test_CPU09_formas_de_pago_validas[Tarjeta] PASSED  [ 47%]
+tests/test_unidad.py::test_CPU09_formas_de_pago_validas[Transferencia] PASSED [ 49%]
+tests/test_unidad.py::test_CPU10_formas_de_pago_invalidas[Bitcoin] PASSED [ 50%]
+tests/test_unidad.py::test_CPU10_formas_de_pago_invalidas[] PASSED       [ 52%]
+tests/test_unidad.py::test_CPU10_formas_de_pago_invalidas[None] PASSED   [ 53%]
+tests/test_unidad.py::test_CPU10_formas_de_pago_invalidas[efectivo] PASSED [ 54%]
+tests/test_unidad.py::test_CPU10_formas_de_pago_invalidas[Vales] PASSED  [ 56%]
+tests/test_unidad.py::test_CPU11_calculo_de_cambio PASSED                [ 57%]
+tests/test_unidad.py::test_CPU12_transiciones_validas PASSED             [ 58%]
+tests/test_unidad.py::test_CPU13_transiciones_invalidas_todas_las_combinaciones PASSED [ 60%]
+tests/test_unidad.py::test_CPU14_transicion_con_rol_incorrecto[Pendiente-En preparaci\xf3n-admin] PASSED [ 61%]
+tests/test_unidad.py::test_CPU14_transicion_con_rol_incorrecto[En preparaci\xf3n-Listo-admin] PASSED [ 63%]
+tests/test_unidad.py::test_CPU14_transicion_con_rol_incorrecto[Listo-Entregado-cocinero] PASSED [ 64%]
+tests/test_unidad.py::test_CPU15_formato_de_pesos PASSED                 [ 65%]
+tests/test_integracion.py::test_CPI01_pedido_llega_a_cocina PASSED       [ 67%]
+tests/test_integracion.py::test_CPI02_total_lo_calcula_el_servidor PASSED [ 68%]
+tests/test_integracion.py::test_CPI03_ciclo_completo_de_estados PASSED   [ 69%]
+tests/test_integracion.py::test_CPI04_aviso_de_pedido_listo PASSED       [ 71%]
+tests/test_integracion.py::test_CPI05_entregado_sale_de_pendientes PASSED [ 72%]
+tests/test_integracion.py::test_CPI06_reportes_de_ventas PASSED          [ 73%]
+tests/test_integracion.py::test_CPI07_persistencia_al_reiniciar_servidor PASSED [ 75%]
+tests/test_integracion.py::test_CPI08_persistencia_al_cerrar_sesion PASSED [ 76%]
+tests/test_integracion.py::test_CPI09_administrar_productos PASSED       [ 78%]
+tests/test_integracion.py::test_CPI10_validaciones_del_pedido PASSED     [ 79%]
+tests/test_integracion.py::test_CPI11_no_se_pueden_saltar_estados PASSED [ 80%]
+tests/test_integracion.py::test_CPI12_personalizacion_y_dos_tickets PASSED [ 82%]
+tests/test_integracion.py::test_CPI13_precio_de_combo PASSED             [ 83%]
+tests/test_integracion.py::test_CPI14_reporte_con_fechas_invalidas PASSED [ 84%]
+tests/test_integracion.py::test_CPI15_orden_de_llegada_en_cocina PASSED  [ 86%]
+tests/test_seguridad.py::test_CPS01_sin_sesion_no_hay_acceso PASSED      [ 87%]
+tests/test_seguridad.py::test_CPS02_cocinero_no_entra_a_funciones_de_admin PASSED [ 89%]
+tests/test_seguridad.py::test_CPS03_cada_rol_solo_hace_sus_cambios PASSED [ 90%]
+tests/test_seguridad.py::test_CPS04_login_incorrecto_e_inyeccion_sql PASSED [ 91%]
+tests/test_seguridad.py::test_CPS05_contrasenas_cifradas PASSED          [ 93%]
+tests/test_seguridad.py::test_CPS06_cerrar_sesion PASSED                 [ 94%]
+tests/test_seguridad.py::test_CPS07_xss_en_nombre_del_cliente PASSED     [ 95%]
+tests/test_seguridad.py::test_CPS08_cabeceras_de_seguridad PASSED        [ 97%]
+tests/test_seguridad.py::test_CPS09_peticiones_que_no_son_json PASSED    [ 98%]
+tests/test_seguridad.py::test_CPS10_datos_manipulados FAILED             [100%]
+
+=================================== FAILURES ===================================
+_________________________ test_CPS10_datos_manipulados _________________________
+
+admin = <FlaskClient <Flask 'app'>>
+
+    def test_CPS10_datos_manipulados(admin):
+        """CP-S10: datos fuera de lo permitido (enviados a mano) se rechazan con 400, nunca con error 500."""
+        refresco = producto_id(admin, "Refresco")
+        pedidos_malos = [
+            {"forma_pago": "Bitcoin", "productos": [{"producto_id": refresco, "cantidad": 1}]},
+            {"forma_pago": "Tarjeta", "productos": [{"producto_id": refresco, "cantidad": 999}]},
+            {"forma_pago": "Tarjeta", "productos": [{"producto_id": 99999, "cantidad": 1}]},
+            {"forma_pago": "Tarjeta", "productos": [{"producto_id": "1; DROP TABLE pedidos", "cantidad": 1}]},
+            {"forma_pago": "Tarjeta", "productos": "no soy lista"},
+            {"forma_pago": "Efectivo", "recibido": "inf", "productos": [{"producto_id": refresco, "cantidad": 1}]},
+            {"forma_pago": "Efectivo", "recibido": "-100", "productos": [{"producto_id": refresco, "cantidad": 1}]},
+        ]
+        for datos in pedidos_malos:
+>           r = admin.post("/api/pedidos", json=datos)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_seguridad.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/usr/local/lib/python3.13/site-packages/werkzeug/test.py:1171: in post
+    return self.open(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/testing.py:235: in open
+    response = super().open(
+/usr/local/lib/python3.13/site-packages/werkzeug/test.py:1120: in open
+    response_parts = self.run_wsgi_app(request.environ, buffered=buffered)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/werkzeug/test.py:992: in run_wsgi_app
+    rv = run_wsgi_app(self.application, environ, buffered=buffered)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/werkzeug/test.py:1268: in run_wsgi_app
+    app_rv = app(environ, start_response)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:1536: in __call__
+    return self.wsgi_app(environ, start_response)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:1514: in wsgi_app
+    response = self.handle_exception(e)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:1511: in wsgi_app
+    response = self.full_dispatch_request()
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:919: in full_dispatch_request
+    rv = self.handle_user_exception(e)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:917: in full_dispatch_request
+    rv = self.dispatch_request()
+         ^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.13/site-packages/flask/app.py:902: in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+app.py:101: in envoltura
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+app.py:368: in api_pedidos
+    recibido = logic.pesos_a_centavos(data.get("recibido"))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+valor = 'inf'
+
+    def pesos_a_centavos(valor):
+        """Convierte un precio capturado (texto o número) a centavos enteros."""
+        if valor is None or (isinstance(valor, str) and valor.strip() == ""):
+            raise ErrorValidacion("El precio es obligatorio.")
+        try:
+            texto = str(valor).strip().replace("$", "").replace(",", "")
+            partes = texto.split(".")
+            if len(partes) > 2 or (len(partes) == 2 and len(partes[1]) > 2):
+                raise ValueError
+>           centavos = round(float(texto) * 100)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^
+E           OverflowError: cannot convert float infinity to integer
+
+logic.py:40: OverflowError
+- generated xml file: /home/claude/proyecto/hamburgueseria/evidencias/ronda1/resultados.xml -
+=========================== short test summary info ============================
+FAILED tests/test_seguridad.py::test_CPS10_datos_manipulados - OverflowError:...
+========================= 1 failed, 72 passed in 6.71s =========================
